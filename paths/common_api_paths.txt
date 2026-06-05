@@ -1,0 +1,200 @@
+# 常见 API 路径（适用于未授权访问测试）
+# 格式：每行一个路径
+# 以 # 开头的行为注释
+
+# ============================================================
+# 用户/账号相关
+# ============================================================
+/api/user
+/api/user/list
+/api/user/info
+/api/users
+/api/users/list
+/api/users/all
+/api/users/info
+/api/user/getUserList
+/api/user/getUserInfo
+/api/account
+/api/account/list
+/api/account/info
+/api/member
+/api/member/list
+/api/member/info
+/api/admin
+/api/admin/list
+/api/admin/user
+/api/v1/user
+/api/v1/users
+/api/v1/user/list
+/api/v1/user/info
+/api/v2/user
+/api/v2/users
+
+# ============================================================
+# 认证/Token
+# ============================================================
+/api/auth
+/api/auth/token
+/api/auth/refresh
+/api/token
+/api/token/refresh
+/api/login
+/api/register
+/api/oauth
+/api/oauth/token
+
+# ============================================================
+# 配置/系统信息
+# ============================================================
+/api/config
+/api/config/list
+/api/settings
+/api/settings/all
+/api/system
+/api/system/info
+/api/system/config
+/api/env
+/api/info
+/api/status
+/api/health
+/api/actuator
+/api/actuator/env
+/api/actuator/health
+/api/actuator/info
+/api/actuator/mappings
+/api/actuator/beans
+/api/actuator/configprops
+/api/actuator/dump
+/api/swagger-ui.html
+/api/swagger-resources
+/api/v2/api-docs
+/api/v3/api-docs
+
+# ============================================================
+# 数据/列表查询
+# ============================================================
+/api/data
+/api/data/list
+/api/list
+/api/all
+/api/query
+/api/search
+/api/export
+/api/download
+/api/file
+/api/files
+/api/upload
+/api/attachment
+
+# ============================================================
+# 后台管理
+# ============================================================
+/admin
+/admin/login
+/admin/user
+/admin/user/list
+/admin/config
+/admin/system
+/admin/api
+/manager
+/manage
+/dashboard
+/console
+/backstage
+
+# ============================================================
+# 数据库/运维
+# ============================================================
+/api/db
+/api/database
+/api/sql
+/api/exec
+/api/command
+/api/shell
+/api/run
+/api/debug
+/api/log
+/api/logs
+/api/trace
+
+# ============================================================
+# 常见框架默认路径
+# ============================================================
+# Spring Boot Actuator
+/actuator
+/actuator/env
+/actuator/health
+/actuator/info
+/actuator/mappings
+/actuator/beans
+/actuator/configprops
+/actuator/dump
+/actuator/trace
+/actuator/logfile
+/actuator/jolokia
+
+# Druid 监控
+/druid/index.html
+/druid/login.html
+/druid/datasource.json
+/druid/sql.json
+/druid/weburi.json
+
+# Swagger
+/swagger-ui.html
+/swagger-resources
+/v2/api-docs
+/v3/api-docs
+/swagger/index.html
+/api-docs
+
+# GraphQL
+/graphql
+/graphiql
+/v1/graphql
+
+# Nacos
+/nacos/
+/nacos/v1/auth/login
+/nacos/v1/ns/instance/list
+/nacos/v1/cs/configs
+
+# 其他常见
+/env
+/info
+/health
+/metrics
+/debug
+/console
+/phpinfo.php
+/.env
+/config.json
+/config.js
+/config.yml
+/package.json
+/web.config
+
+# ============================================================
+# API v1/v2/v3 通用模式
+# ============================================================
+/api/v1/config
+/api/v1/settings
+/api/v1/system
+/api/v1/admin
+/api/v1/data
+/api/v1/list
+/api/v1/export
+/api/v1/file
+/api/v1/log
+
+/api/v2/config
+/api/v2/settings
+/api/v2/system
+/api/v2/admin
+/api/v2/data
+/api/v2/list
+/api/v2/export
+
+/api/v3/config
+/api/v3/settings
+/api/v3/system
